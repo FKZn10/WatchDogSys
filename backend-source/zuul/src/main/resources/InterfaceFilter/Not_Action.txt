@@ -1,2 +1,0 @@
-/todoCenter/getUserToDoSummary
-/OrganizationManage/checkUserLoginTimeOut

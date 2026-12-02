@@ -1,7 +1,10 @@
-/private/
+/private/*
+!/private/tianditu.key
+/data/
 /logs/
 /run/
 *.local.sql
+*.credential.xml
 .env.local
 .env.*.local
 node_modules/
